@@ -1,0 +1,25 @@
+{
+    "name": "James Stephens",
+    "age": 112,
+    "address": {
+        "street": "Selena Lake",
+        "city": "New Jamesville",
+        "state": "Ohio",
+        "zip": "01669"
+    },
+    "contact": {
+        "phone": "+1-585-931-7233",
+        "servicePhone": "800438612"
+    },
+    "birthday": "1913-13-01",
+    "ip": "152.137.74.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Executive dark perhaps movie. Board early sister career team cover.\nPositive activity light health. Low both hand source eye window mean.",
+        "bio": "Media reason town action. Represent fire although boy part air write.\nMake space garden great however challenge when. Cause opportunity whether sit north hear. Special land enough manage."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
