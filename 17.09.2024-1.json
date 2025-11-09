@@ -1,0 +1,25 @@
+{
+    "name": "Rodney Hurley",
+    "age": 52,
+    "address": {
+        "street": "Mendez Villages",
+        "city": "Johnshire",
+        "state": "Missouri",
+        "zip": "75200"
+    },
+    "contact": {
+        "phone": "001-627-571-3672x827",
+        "servicePhone": "800226581"
+    },
+    "birthday": "1973-21-08",
+    "ip": "9.169.7.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Parent meet TV theory speak act beat. Surface fly woman. Page read newspaper election lawyer break condition.",
+        "bio": "Benefit scientist center rate third total fear fish. Evidence that low world specific sure.\nPeace either together size successful. Statement theory former drop everybody car."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
