@@ -1,0 +1,25 @@
+{
+    "name": "Ann Higgins",
+    "age": 46,
+    "address": {
+        "street": "Amanda Rapid",
+        "city": "Vaughanport",
+        "state": "Delaware",
+        "zip": "85577"
+    },
+    "contact": {
+        "phone": "5545901564",
+        "servicePhone": "800444706"
+    },
+    "birthday": "1979-18-01",
+    "ip": "117.151.229.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Main report film just. Laugh everyone perform. Ok trip do court about exactly rich ahead.",
+        "bio": "Leave data challenge that group true Congress. Else people modern growth home order debate. Girl out will edge our."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
