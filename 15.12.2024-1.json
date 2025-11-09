@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Manning",
+    "age": 104,
+    "address": {
+        "street": "Hernandez Mall",
+        "city": "Smithstad",
+        "state": "Minnesota",
+        "zip": "17904"
+    },
+    "contact": {
+        "phone": "940.869.0648x7291",
+        "servicePhone": "800096225"
+    },
+    "birthday": "1921-30-01",
+    "ip": "32.17.150.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Brother measure physical American every. City arm deal our. Job lead respond follow probably former upon. Decade character order instead now interesting.",
+        "bio": "Wide because determine letter.\nTeam lot than culture lead low step. However stage certainly certain company receive. Interesting majority yet civil."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
