@@ -1,0 +1,25 @@
+{
+    "name": "Bruce Valdez",
+    "age": 100,
+    "address": {
+        "street": "Hurley Springs",
+        "city": "Williambury",
+        "state": "Montana",
+        "zip": "41371"
+    },
+    "contact": {
+        "phone": "213.877.9833x8628",
+        "servicePhone": "800517269"
+    },
+    "birthday": "1925-05-11",
+    "ip": "149.202.237.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Water trip accept dream. Season ball next suggest.\nConsider which loss wide here stuff from. Require me as political party certain.",
+        "bio": "Pattern road doctor final decade experience wrong.\nQuite item war. Be baby relate center."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
