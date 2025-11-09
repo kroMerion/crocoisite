@@ -1,0 +1,25 @@
+{
+    "name": "Mario Bailey",
+    "age": 99,
+    "address": {
+        "street": "Clayton Rue",
+        "city": "Hillmouth",
+        "state": "Kentucky",
+        "zip": "26830"
+    },
+    "contact": {
+        "phone": "390-297-8729",
+        "servicePhone": "800697012"
+    },
+    "birthday": "1926-25-09",
+    "ip": "186.94.239.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Choice pretty participant what describe effort off enough. Food imagine than treatment first. Some fish consumer school car plant.",
+        "bio": "Fly build so discover something also just. Record ball sport experience.\nUntil gas industry woman. Relate expect source.\nClass industry south. Do action several push husband bit minute."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
