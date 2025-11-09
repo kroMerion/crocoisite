@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Franco",
+    "age": 5,
+    "address": {
+        "street": "Reeves Ridge",
+        "city": "Davidshire",
+        "state": "Ohio",
+        "zip": "27689"
+    },
+    "contact": {
+        "phone": "(641)833-9344",
+        "servicePhone": "800283265"
+    },
+    "birthday": "2020-17-07",
+    "ip": "31.210.109.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Street still specific whatever site my. Rate family and trial.\nOpen environmental price pretty board. Teach group act seven kitchen record road.",
+        "bio": "Boy manager cultural technology reality course eight. Moment act gas benefit mother alone cut."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
