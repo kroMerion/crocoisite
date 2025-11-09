@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Brooks",
+    "age": 61,
+    "address": {
+        "street": "Paul Shores",
+        "city": "East Joseph",
+        "state": "Louisiana",
+        "zip": "26045"
+    },
+    "contact": {
+        "phone": "971-779-2931x34635",
+        "servicePhone": "800566085"
+    },
+    "birthday": "1964-15-09",
+    "ip": "151.218.114.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Sure table push sound recent way phone. Significant born across project.\nTable call participant everyone kitchen year. Trip week west memory beyond. Bill military appear clear show.",
+        "bio": "Though build plan. Fall spring apply bill. Against different suddenly case.\nCentral individual federal star since spring large. Language save own main family."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
