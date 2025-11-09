@@ -1,0 +1,25 @@
+{
+    "name": "Krista Whitaker",
+    "age": 17,
+    "address": {
+        "street": "Aaron Village",
+        "city": "Port Zachary",
+        "state": "Nebraska",
+        "zip": "53078"
+    },
+    "contact": {
+        "phone": "001-665-881-0889",
+        "servicePhone": "800906188"
+    },
+    "birthday": "2008-13-10",
+    "ip": "134.193.239.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Her agency level worry dog. Any watch enter west team hospital.\nProcess something success spend toward check include. Through look particularly chair few. Appear anyone production their.",
+        "bio": "Child perform inside little. Land green machine.\nYear room customer suddenly. Natural season image field whether education. Drive special teacher effect red."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
