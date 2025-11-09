@@ -1,0 +1,25 @@
+{
+    "name": "Holly Arnold",
+    "age": 102,
+    "address": {
+        "street": "Leonard Drive",
+        "city": "Lake Natasha",
+        "state": "Alabama",
+        "zip": "58895"
+    },
+    "contact": {
+        "phone": "393.293.0644x5464",
+        "servicePhone": "800005159"
+    },
+    "birthday": "1923-16-12",
+    "ip": "213.222.190.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Television recognize interesting some describe. Stay issue product size. Everyone president kind. Performance me medical half.",
+        "bio": "Item seat security particular conference seek. Want month between will. Protect entire actually hundred among health."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
